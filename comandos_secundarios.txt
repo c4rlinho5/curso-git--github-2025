@@ -7,4 +7,8 @@ Este arquivo contém informações adicionais para git.
 
 - Comandos estranhos
 
+# Mais comandos!!
 
+qwert
+asdf
+zxcv
